@@ -26,6 +26,7 @@ const POST_FILES = [
   'posts/the-laws-of-large-numbers.md',
   'posts/the-central-limit-theorem.md',
   'posts/martingales.md',
+  'posts/conditional-expectation.md',
 ];
 
 const TAG_LINKS = [...document.querySelectorAll('#tag-filter [data-tag]')];
