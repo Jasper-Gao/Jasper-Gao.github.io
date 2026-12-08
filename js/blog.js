@@ -10,6 +10,7 @@
 const POST_FILES = [
   'posts/csapp-chapter-1.md',
   'posts/csapp-chapter-2.md',
+  'posts/csapp-chapter-3.md',
   'posts/good-enough-practices-in-scientific-computing.md',
   'posts/cookiecutter-data-science-opinions.md',
   'posts/combinatorial-analysis.md',
